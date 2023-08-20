@@ -1,1 +1,3 @@
-Welcome to the arint wiki!
+# First wiki
+
+Welcome to the **arint** wiki!
